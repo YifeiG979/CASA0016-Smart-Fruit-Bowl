@@ -1,0 +1,5 @@
+Check whether different sensors operate independently, and whether there are short-circuit routes, etc.
+  1. LCD I2C 1602
+  2. SGP30
+  3. DHT22
+  4. HX711 + Load Cell
